@@ -86,7 +86,7 @@ export default function Header() {
             <NavLink
               to="/admin"
               className={({ isActive }) =>
-                `rounded-full px-2 py-1.5 text-[13px] sm:px-3.5 sm:py-2 sm:text-sm font-medium font-ui transition-colors ${
+                `hidden md:block rounded-full px-2 py-1.5 text-[13px] sm:px-3.5 sm:py-2 sm:text-sm font-medium font-ui transition-colors ${
                   isActive
                     ? "bg-accent text-white"
                     : "text-accent hover:bg-accent/10"
