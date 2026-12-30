@@ -27,18 +27,18 @@ export default function WhatsAppButton() {
       title="Consultar por WhatsApp"
       className="
         group
-        fixed bottom-6 right-5 z-40
+        fixed bottom-20 right-5 z-40
         flex h-14 w-14 items-center justify-center
         rounded-full bg-[#25D366] shadow-lg shadow-[#25D366]/40
         transition-all duration-300
         hover:scale-110 hover:shadow-xl hover:shadow-[#25D366]/50
         focus:outline-none focus:ring-4 focus:ring-[#25D366]/40
-        sm:bottom-8 sm:right-8
+        md:bottom-8 md:right-8
       "
     >
       {/* Pulse ring animation */}
       <span
-        className="absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping"
+        className="pointer-events-none absolute inset-0 rounded-full bg-[#25D366] opacity-30 animate-ping"
         aria-hidden="true"
       />
 
